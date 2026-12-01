@@ -11,6 +11,8 @@
 <p align="center"><b>AI-powered personal finance manager built for Pakistani Rupees</b></p>
 <p align="center">Track expenses · Set budgets · Chase savings goals · Get AI insights · Chat with your finances</p>
 
+> **Status: local-only project.** FinCopilot runs on your own machine (SQLite database, local Ollama model) and is not deployed. It is a personal project, not a production service, so review the security settings (secrets, CORS, hosting) before exposing it to the internet.
+
 ---
 
 ## ✨ Features
